@@ -1,0 +1,36 @@
+.login-page{min-height:100vh;background:#f1f5ff}.login-layout{min-height:100vh;display:grid;grid-template-columns:minmax(340px,1.08fr) minmax(390px,.92fr);max-width:1440px;margin:auto;background:#fff;box-shadow:0 10px 60px rgba(40,70,145,.1)}
+.login-art{background:linear-gradient(150deg,#6279e2,#7a8ef2 55%,#a2b9ff);color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:40px 8%}
+.login-art:before,.login-art:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12)}.login-art:before{width:300px;height:300px;top:-170px;left:-80px}.login-art:after{width:360px;height:360px;bottom:-190px;right:-160px}
+.login-brand{position:absolute;top:32px;left:8%;display:flex;align-items:center;gap:10px;font-size:21px;color:#ffe36a;font-weight:900;z-index:1}
+.login-art img{position:relative;z-index:1;width:100%;max-height:340px;object-fit:contain;filter:drop-shadow(0 12px 12px rgba(31,51,126,.13))}.login-art .login-photo{height:340px;object-fit:cover;border-radius:22px;box-shadow:0 14px 30px rgba(31,51,126,.2)}
+.login-brand img{width:auto;height:56px;max-width:48px;max-height:none;object-fit:contain;border:0;border-radius:0;background:transparent;filter:none}
+.login-art-copy{position:relative;z-index:1;text-align:center;margin-top:13px}.login-art-copy>span{font-size:35px}.login-art-copy h1{font-size:29px;line-height:1.15;margin:6px 0 9px;font-weight:900}.login-art-copy p{margin:0;color:#eef2ff}
+.login-cloud{position:relative;z-index:1;align-self:center;margin-top:28px;border-radius:30px;background:rgba(255,255,255,.19);padding:11px 21px;font-weight:800}
+.login-panel{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:38px 9%}.login-card{width:100%;max-width:410px}.login-eyebrow{font-size:10px;letter-spacing:.13em;color:#6583dc;font-weight:900}.login-card h2{font-size:29px;margin:8px 0 3px;color:#192d70}.login-card>p{margin:0 0 24px;color:#7e8aa8}
+.login-card .form-stack{gap:17px}.login-card .form-stack label{font-size:13px}.login-card .form-stack input{padding:13px 14px}.button-wide{width:100%;padding:13px;margin-top:4px}.button-wide span{font-size:20px}
+.login-note{display:flex;gap:10px;background:#f0f5ff;border:1px solid #e2eafe;border-radius:13px;margin-top:20px;padding:12px;font-size:11px;line-height:1.7;color:#56658b}.login-note>span{font-size:22px}
+.login-footer{margin-top:30px;font-size:11px;color:#9aa4bc;text-align:center}.mobile-brand{display:none}
+@media(max-width:760px){.login-layout{grid-template-columns:1fr}.login-art{display:none}.login-panel{min-height:100vh;padding:24px}.mobile-brand{display:flex;align-items:center;gap:9px;align-self:flex-start;margin-bottom:36px;font-size:20px;font-weight:900;color:#4b64cf}.mobile-brand img{width:auto;height:46px;max-width:39px;object-fit:contain}.login-card{max-width:430px}.login-footer{margin-top:28px}}
+
+/* Full-screen login inspired by the provided reference layout. */
+.login-page{background:#1f3043;overflow:hidden}
+.login-layout{display:block;position:relative;max-width:none;background:transparent;box-shadow:none}
+.login-art{position:fixed;inset:0;display:block;padding:0;background:#1f3043;z-index:0}
+.login-art:before{content:"";position:absolute;inset:0;width:auto;height:auto;border-radius:0;background:rgba(12,27,45,.15);z-index:1}
+.login-art:after{display:none}
+.login-art .login-photo{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;border-radius:0;box-shadow:none;filter:none;z-index:0}
+.login-brand,.login-art-copy,.login-cloud{display:none}
+.login-panel{position:relative;z-index:2;min-height:100vh;padding:24px;justify-content:center;background:transparent}
+.login-card{max-width:325px;padding:30px 28px 28px;background:rgba(255,255,255,.56);border:1px solid rgba(255,255,255,.8);border-radius:18px;box-shadow:0 18px 45px rgba(0,0,0,.24);backdrop-filter:none;-webkit-backdrop-filter:none}
+.login-eyebrow{display:block;text-align:center;font-size:20px;line-height:1.2;letter-spacing:-.03em;color:#071629;font-weight:900;text-shadow:0 1px 2px rgba(255,255,255,.7)}
+.login-card h2{text-align:center;font-size:0;letter-spacing:.08em;margin:6px 0 0;color:#243f5d;font-weight:900;text-shadow:0 1px 2px rgba(255,255,255,.7)}.login-card h2:after{content:"SMK PGRI 2 PONOROGO";font-size:11px}
+.login-card>p{display:none}
+.login-card .form-stack{gap:14px;margin-top:28px}
+.login-card .form-stack label{font-size:11px;color:#10253d;gap:6px;font-weight:900;text-shadow:0 1px 2px rgba(255,255,255,.8)}
+.login-card .form-stack input{height:40px;padding:10px 12px;border-radius:9px;background:rgba(255,255,255,.44);border-color:rgba(210,224,236,.95);color:#071629;font-size:12px;font-weight:800;text-shadow:none}
+.login-card .form-stack input::placeholder{color:#40546b;opacity:1;font-weight:700}
+.login-card .form-stack input:focus{border-color:#10b981;box-shadow:0 0 0 3px rgba(16,185,129,.13)}
+.login-card .button-primary{background:linear-gradient(100deg,#12b981,#009c72);box-shadow:0 7px 14px rgba(0,156,114,.22);border-radius:9px;font-size:12px;padding:12px}
+.login-note{display:none}
+.login-footer{margin-top:17px;color:rgba(255,255,255,.7)}
+@media(max-width:760px){.login-art{display:block}.login-panel{min-height:100vh;padding:18px}.mobile-brand{display:none}.login-card{max-width:345px;padding:28px 24px 25px}}
